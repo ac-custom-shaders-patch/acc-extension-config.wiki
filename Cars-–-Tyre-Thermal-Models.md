@@ -43,7 +43,7 @@ PERFORMANCE_CURVE=tcurve.lut        ; grip mult vs temperature lookup table
 ;PERFORMANCE_MAP=tmap.2dlut         ; grip mult vs temperature (degC, x) and sliding velocity (m/s, y) 2d lookup table. If you don't have data, not recommended.
 
 BULK_THICKNESS=0.015                ; thickness of entire bulk section, meters
-SIDEWALL_THICKNESS=0.005            ; thickness of entire sidewall section (per side), m
+SIDEWALL_THICKNESS=0.010            ; thickness of entire sidewall section (per side), m
 
 VOLUMETRIC_HEAT_CAPACITY=1700       ; kJ/(m^3K), baseline at 0C
 SURFACE_TRANSFER=500                ; Baseline road heat transfer rate, W/(m^2K)
