@@ -12,6 +12,14 @@ DISABLE_RAY_DOUBLING=0    ;set to 1 to disable low speed ray doubling (good for 
 
 ---
 
+## Tire Optimal Longitudinal Pressure Mult (new in 0.3.0)
+```ini
+[FRONT]
+PRESSURE_IDEAL_X_MULT=1.0  ; Multiplier for IDEAL_PRESSURE for longitudinal forces. Normalized such that available grip = load sensitivity lookup tables at IDEAL_PRESSURE
+```
+
+---
+
 ## Maxwell Hysteresis Damping (new in 0.3.0)
 ```ini
 [FRONT]
