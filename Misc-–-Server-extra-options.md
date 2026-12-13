@@ -2,6 +2,25 @@ Update v0.1.69 brings an ability to add extra parameters to servers: a simple IN
 
 # Available options
 
+### Most important
+
+Please use these settings for all servers.
+
+```ini
+[EXTRA_TWEAKS]
+CUSTOM_MOTION = 1, RESET ; improve wheels placement for remote cars
+
+
+[CUSTOM_PHYSICS]
+REAL_MASS = 1  ; real mass for the remote cars
+NEW_MOTION_PREDICTION = 1  ; better motion prediction for remote cars, preventing low ping cars from jumping around
+YIELDING_COLLIDERS = 1 ; alter the way collisions work, to stop remote cars from being immovable walls
+
+[PHYSICS_EXPERIMENTS]
+EQUALIZE_PITS_CHECK = 1  ; use the same distance for checking if car is in pits for graphics and physics
+AWAKE_IN_PITS = 2  ; awake car in pits, so that changes would settle quickly
+```
+
 ### Racing rules
 
 It might be a good idea to set some strict limit for CSP version if you’re using those (setting it to at least 0.1.69 for basic options), to make sure everybody would race in the same rules and conditions.
